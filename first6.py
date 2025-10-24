@@ -7,15 +7,15 @@ st.title('动画片🍒🍒🍒🦖🦖')
 
 #视频网址
 video_url=[{
-    'url':'videodir/樱桃小丸子1.mp4',
+    'url':'樱桃小丸子1.mp4',
     'title':'樱桃小丸子🍒',
     'episode':'1'
     },{
-    'url':'videodir/樱桃小丸子2.mp4',
+    'url':'樱桃小丸子2.mp4',
     'title':'樱桃小丸子🍒',
     'episode':'2'
     },{
-    'url':'videodir/奶龙.mp4',
+    'url':'奶龙.mp4',
     'title':'奶龙🦖',
     'episode':'3'}
 ]
@@ -42,6 +42,7 @@ def play(arg):
 
 for i in range(len(video_url)):
     st.button('第'+str(i+1)+'集',use_container_width=True,on_click=play,args=([i]))
+
 
 
 
